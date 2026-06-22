@@ -97,8 +97,8 @@
     "vscode:prepublish": "tsc -p ."
   },
   "devDependencies": {
-    "@types/node": "^25",
-    "@types/vscode": "^1.120.0",
+    "@types/node": "^26",
+    "@types/vscode": "^1.125.0",
     "typescript": "^6.0.3"
   }
 }
